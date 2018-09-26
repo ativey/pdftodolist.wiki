@@ -1,6 +1,14 @@
+# Installing MYSQL
 
+Grab set up package from https://dev.mysql.com/downloads/repo/apt/
 
+work@main:~/Downloads$ sudo dpkg -i mysql-apt-config_0.8.10-1_all.deb
+work@main:~/Downloads$ sudo apt-get update
+work@main:~/Downloads$ sudo apt-get install mysql-server
 
+work@main:~/Downloads$ sudo service mysql status
+work@main:~/Downloads$ sudo service mysql stop
+work@main:~/Downloads$ sudo service mysql start
 
 
 
